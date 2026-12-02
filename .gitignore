@@ -1,0 +1,15 @@
+# Android build & local machine config
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+*.iml
+
+# Compiled native JNI shared libraries (regenerated via ./scripts/build-native.sh)
+android/app/src/main/jniLibs/
+
+# Go build outputs / temp databases
+*.db
+*.db-shm
+*.db-wal
