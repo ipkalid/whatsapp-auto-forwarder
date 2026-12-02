@@ -160,13 +160,13 @@ class ForwarderService : Service() {
         )
 
         val title = when (state.status) {
-            "connected" -> "WorkHub Active (${state.linkedPhone.ifBlank { "Linked" }})"
-            "pairing" -> "WorkHub Waiting for Pairing Code"
-            "connecting" -> "WorkHub Connecting…"
-            "disconnected" -> "WorkHub Reconnecting…"
-            "logged_out" -> "WorkHub Unlinked — Action Needed"
-            "unpaired" -> "WorkHub Ready — Link WhatsApp"
-            else -> "WorkHub Forwarder"
+            "connected" -> "WA Auto Forwarder (${state.linkedPhone.ifBlank { "Linked" }})"
+            "pairing" -> "WA Auto Forwarder — Enter Pairing Code"
+            "connecting" -> "WA Auto Forwarder Connecting…"
+            "disconnected" -> "WA Auto Forwarder Reconnecting…"
+            "logged_out" -> "WA Auto Forwarder Unlinked"
+            "unpaired" -> "WA Auto Forwarder — Link WhatsApp"
+            else -> "WA Auto Forwarder"
         }
 
         val text = when (state.status) {

@@ -112,7 +112,7 @@ fun MainScreen(
             onDismissRequest = { showUnlinkDialog = false },
             title = { Text("Unlink WhatsApp?") },
             text = {
-                Text("This disconnects WorkHub from WhatsApp Linked Devices and stops forwarding until you pair again.")
+                Text("This disconnects WA Auto Forwarder from WhatsApp Linked Devices and stops forwarding until you pair again.")
             },
             confirmButton = {
                 TextButton(
@@ -138,12 +138,12 @@ fun MainScreen(
                 title = {
                     Column {
                         Text(
-                            text = "WorkHub Forwarder",
+                            text = "WhatsApp Auto Forwarder",
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.SemiBold,
                         )
                         Text(
-                            text = "SMS & WhatsApp DM background relay",
+                            text = "Local SMS & WhatsApp relay (no server)",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )

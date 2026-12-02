@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "WorkHub"
+rootProject.name = "WhatsAppAutoForwarder"
 include(":app")

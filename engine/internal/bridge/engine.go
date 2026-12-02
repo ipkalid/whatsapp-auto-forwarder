@@ -115,7 +115,7 @@ func (e *Engine) Start(dataDir string, cfg Config) error {
 	}
 
 	// Set a clean companion device label shown inside WhatsApp -> Linked Devices.
-	store.SetOSInfo("WorkHub Forwarder", [3]uint32{1, 0, 0})
+	store.SetOSInfo("WA Auto Forwarder", [3]uint32{1, 0, 0})
 
 	waDBPath := filepath.Join(dataDir, "whatsmeow.db")
 	waDSN := fmt.Sprintf("file:%s?_foreign_keys=on&_journal_mode=WAL&_busy_timeout=5000", waDBPath)
@@ -522,8 +522,8 @@ func (e *Engine) SendTestMessage() error {
 		return errors.New("link WhatsApp first before sending a test message")
 	}
 
-	formatted := fmt.Sprintf("✅ WorkHub test message (%s)\nSMS and WhatsApp forwarding is connected.", e.now().Format("15:04:05"))
-	_, _, err := st.EnqueueIfNew("", SourceTest, "WorkHub", "Test forwarding message", formatted, e.now().UnixMilli())
+	formatted := fmt.Sprintf("✅ WhatsApp Auto Forwarder test (%s)\nLocal SMS and WhatsApp forwarding is active.", e.now().Format("15:04:05"))
+	_, _, err := st.EnqueueIfNew("", SourceTest, "WA Auto Forwarder", "Test forwarding message", formatted, e.now().UnixMilli())
 	if err != nil {
 		return err
 	}
